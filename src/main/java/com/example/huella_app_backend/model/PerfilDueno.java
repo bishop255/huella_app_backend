@@ -2,6 +2,7 @@ package com.example.huella_app_backend.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
+import jakarta.persistence.OneToOne;
 
 @Entity
 public class PerfilDueno {
@@ -10,6 +11,8 @@ public class PerfilDueno {
     private String direccion;
     private String contacto;
 
+
+    OneToOne(mappedBy = "perfilDueno")
     private Usuario usuario;
 
     public PerfilDueno() {

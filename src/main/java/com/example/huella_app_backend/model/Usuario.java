@@ -1,7 +1,10 @@
 package com.example.huella_app_backend.model;
 
 import jakarta.persistence.Entity;
+import jakarta.persistence.ForeignKey;
 import jakarta.persistence.Id;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.OneToOne;
 
 @Entity
 public class Usuario {
@@ -13,6 +16,7 @@ public class Usuario {
     private String rol;
     private String fotoPerfil;
 
+    OneToOne
     private PerfilDueno perfilDueno;
 
     public Usuario() {
